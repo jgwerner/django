@@ -14,7 +14,6 @@ __pycache__/
 
 # IDES like PyCharm or VSCode
 *.idea
-.vscode/
 
 # Distribution / packaging
 env/
@@ -128,7 +127,6 @@ vendored/
 tmp/
 
 # local environment variables
-.env*
 
 # Local .terraform directories
 scripts/terraform/.terraform
@@ -158,3 +156,4 @@ override.tf.json
 # !example_override.tf
 
 # Include tfplan files to ignore the plan output of command: terraform plan -out=tfplan
+config.bat

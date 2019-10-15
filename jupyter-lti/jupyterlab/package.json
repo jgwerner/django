@@ -26,7 +26,7 @@
     "url": "https://github.com/illumidesk/illumidesk.git"
   },
   "scripts": {
-    "build": "tsc --build",
+    "build": "node init && tsc --build",
     "clean": "rimraf lib",
     "precommit": "lint-staged",
     "prepare": "npm run clean && npm run build",
