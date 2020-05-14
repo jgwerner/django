@@ -4,6 +4,9 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# ide's
+.idea
+
 # C extensions
 *.so
 
@@ -152,7 +155,6 @@ typings/
 
 
 ### VisualStudioCode template
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -274,6 +276,6 @@ illumidesk/media/
 
 
 .ipython/
-.env
 .envs/*
 !.envs/.local/
+config.bat
