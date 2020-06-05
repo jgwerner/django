@@ -9,9 +9,9 @@
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "webpack --mode production",
-    "dev": "webpack --mode development",
-    "dev-watch": "webpack --mode development --watch"
+    "build": "node init && webpack --mode production",
+    "dev": "node init && webpack --mode development",
+    "dev-watch": "node init && webpack --mode development --watch"
   },
   "author": "The IllumiDesk Team",
   "homepage": "http://illumidesk.com/",
@@ -34,6 +34,8 @@
     "webpack-cli": "^3.3.11"
   },
   "release": {
-      "branches": ["master"]
+    "branches": [
+      "master"
+    ]
   }
 }
